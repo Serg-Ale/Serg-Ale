@@ -67,7 +67,7 @@
 
 <img src="./assets/h-desk.svg" width="100%" alt="A desktop that follows the wallpaper" />
 
-<p align="center"><sub><b>Noir</b> is the theme deck of my KDE desktop: an endless arc of cards, one per flavor, each with its own palette. Pick one and the system recolors. <b><a href="https://github.com/Serg-Ale/Thema">Thema</a></b> does the same for the apps: it takes the accent from the wallpaper and hands it to Claude Desktop and Spotify. Noir repaints the rest of the system: window borders, the panel, terminals and Qt apps.</sub></p>
+<p align="center"><sub><b>Noir</b> is the theme deck of my KDE desktop: an endless arc of cards, one per flavor, each with its own palette. Pick one and the system recolors. <b>Thema</b> does the same for the apps: it takes the accent from the wallpaper and hands it to Claude Desktop and Spotify. Noir repaints the rest of the system: window borders, the panel, terminals and Qt apps.</sub></p>
 
 <p align="center">
   <img src="./assets/media/deck-ciclo.gif" width="100%" alt="The Noir theme deck cycling through five flavors, with the interface color following the center card." />
