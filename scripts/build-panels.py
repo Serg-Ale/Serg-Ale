@@ -54,7 +54,8 @@ HEADINGS = [
     ("h-stack", "05", "Stack"),
     ("h-how", "06", "How I work"),
     ("h-path", "07", "Path"),
-    ("h-contact", "08", "Let's talk"),
+    ("h-community", "08", "Community and leadership"),
+    ("h-contact", "09", "Let's talk"),
 ]
 
 # Flow of the meetings system: (column label, boxes). A box is (title, text, stack, color).
@@ -100,7 +101,7 @@ PATH_INTRO = ("I like understanding how technology works underneath. It is the c
               "with a computer and an idea, I can change what is around me.")
 PATH = [
     ("School", "Alura", None, "The state of Paraná gave students access to Alura. I started with Java, mostly because of Minecraft."),
-    ("2022", "UTFPR + TCS", "INTERN", "First job in June, degree in July. Front end to back end, Java, Spring Boot and Node.js, and Scrum Master on the capstone."),
+    ("2021-22", "UTFPR + TCS", "INTERN", "Computer Engineering in 2021, then Systems Analysis in 2022. First job that June: Java, Spring Boot and Node.js, and Scrum Master on the capstone."),
     ("2023", "TCS", "ANALYST", "Production support for a large retail chain's overnight systems, and the technical link in incident war rooms."),
     ("2024", "Aeon Tech", "JR", "Rebuilt the product with a team of four to five. Front end, auth and the landing page, plus a self-hosted WhatsApp automation base."),
     ("2026", "Aeon Tech + Kaizen", "MID-LEVEL", "Mid-level since March, on Corta-ai across web, API, billing and analytics. Partner-dev at Kaizen, on Atrium."),
@@ -113,6 +114,17 @@ STACK = [
     ("AUTOMATION AND AI", ["agents", "n8n", "whatsapp", "chatbot"]),
     ("QUALITY AND DELIVERY", ["jest", "vitest", "playwright", "junit", "cicd", "docker", "kubernetes", "terraform", "aws"]),
     ("DAILY TOOLS", ["linux", "neovim", "git", "pnpm", "claude"]),
+]
+
+
+# (period, organization, role, text, color)
+COMMUNITY = [
+    ("2021-2022", "DACOMP", "President",
+     "Computing students' association, UTFPR Corn\u00e9lio Proc\u00f3pio. Named successor by the outgoing president and approved by the association. Sports and community events and the merchandise line.", ORANGE),
+    ("2022-2023", "DCE", "President",
+     "Central students' union of the same campus, elected in a formal election with a minimum quorum. Student representation on university councils, including COUNI, keeping engagement alive through and after the pandemic.", TEAL),
+    ("Since Nov 2026", "Frente Trans de Londrina", "Full-stack developer, volunteer",
+     "Building the organization's website, from prototype onwards.", ORANGE),
 ]
 
 
@@ -346,6 +358,33 @@ def build_path():
           "2026 mid-level at Aeon Tech and partner developer at Kaizen.")
 
 
+def build_community():
+    w, gap, h_pad = 1200, 18, 28
+    card_w = (w - gap * (len(COMMUNITY) - 1)) / len(COMMUNITY)
+    cards, height = [], 0
+    for i, (period, org, role, text_, color) in enumerate(COMMUNITY):
+        x = i * (card_w + gap)
+        inner = [t(f"{x + 24:.1f}", 42, esc(period.upper()), 12, color, MONO, None, 2)]
+        y = 76
+        for line in wrap(org, 22, card_w - 48, 0.52):
+            inner.append(t(f"{x + 24:.1f}", y, esc(line), 22, TEXT, SANS, 700))
+            y += 28
+        inner.append(t(f"{x + 24:.1f}", y, esc(role), 15, color, SANS, 700))
+        para, end = paragraph(f"{x + 24:.1f}", y + 32, text_, 16, MUTED, card_w - 48, 23)
+        inner.append(para)
+        height = max(height, end + h_pad)
+        cards.append((x, color, "".join(inner)))
+    body = []
+    for x, color, inner in cards:
+        body.append(f'<rect x="{x + 0.5:.1f}" y="0.5" width="{card_w - 1:.1f}" height="{height - 1}" rx="16" fill="{BG}" stroke="{LINE}"/>')
+        body.append(f'<rect x="{x + 16:.1f}" y="0.5" width="{card_w - 32:.1f}" height="3" rx="1.5" fill="{color}"/>')
+        body.append(inner)
+    label = "Community and leadership: " + " ".join(f"{r}, {o}, {p}. {x}" for p, o, r, x, _ in COMMUNITY)
+    svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {height}" role="img" aria-label="{esc(label)}">{"".join(body)}</svg>\n'
+    with open(os.path.join(ASSETS, "community.svg"), "w", encoding="utf-8") as f:
+        f.write(svg)
+
+
 def build_stack():
     w, tile, pitch, label_w = 1272, 52, 86, 250
     body = ['<g transform="translate(36,32)">']
@@ -372,4 +411,5 @@ if __name__ == "__main__":
     build_how()
     build_path()
     build_stack()
+    build_community()
     print("built:", ", ".join(n for n, *_ in HEADINGS), "proof, flow, how, trajectory, stack")

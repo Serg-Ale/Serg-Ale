@@ -118,6 +118,12 @@
 
 <br/>
 
+<img src="./assets/h-community.svg" width="100%" alt="Community and leadership" />
+
+<img src="./assets/community.svg" width="100%" alt="Community and leadership: president of DACOMP, the computing students' association at UTFPR Cornélio Procópio, 2021 to 2022; president of the campus central students' union (DCE), 2022 to 2023; volunteer full-stack developer at Frente Trans de Londrina since November 2026." />
+
+<br/>
+
 <img src="./assets/h-contact.svg" width="100%" alt="Let's talk" />
 
 <p align="center">
