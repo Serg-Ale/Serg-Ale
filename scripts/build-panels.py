@@ -30,7 +30,9 @@ BRAND = {
     "agents": "#FF5B1F", "cicd": "#2DD4BF", "chatbot": "#FF5B1F", "jest": "#C21325", "tailwind": "#38BDF8",
     "gsap": "#88CE02", "reactquery": "#FF4154", "supabase": "#3ECF8E", "typeorm": "#E83524",
     "vitest": "#8FC13A", "playwright": "#2EAD33", "git": "#F05032", "neovim": "#57A143",
-    "linux": "#FCC624", "claude": "#D97757", "pnpm": "#F69220",
+    "linux": "#FCC624",
+    "java": "#E76F00", "spring": "#6DB33F", "rabbitmq": "#FF6600", "angular": "#DD0031",
+    "kubernetes": "#5B8DEF", "terraform": "#8B6FE8", "aws": "#FF9900", "claude": "#D97757", "pnpm": "#F69220",
 }
 NAMES = {
     "ts": "TypeScript", "js": "JavaScript", "py": "Python", "react": "React", "next": "Next.js",
@@ -39,7 +41,8 @@ NAMES = {
     "supabase": "Supabase", "agents": "AI agents", "n8n": "n8n", "whatsapp": "WhatsApp API",
     "chatbot": "Chatbots", "jest": "Jest", "vitest": "Vitest", "playwright": "Playwright", "junit": "JUnit",
     "cicd": "CI/CD", "docker": "Docker", "linux": "Linux", "neovim": "Neovim", "git": "Git", "pnpm": "pnpm",
-    "claude": "Claude Code",
+    "claude": "Claude Code", "java": "Java", "spring": "Spring Boot", "rabbitmq": "RabbitMQ",
+    "angular": "Angular", "kubernetes": "Kubernetes", "terraform": "Terraform", "aws": "AWS",
 }
 
 # ---------------------------------------------------------------- data
@@ -104,11 +107,11 @@ PATH = [
 ]
 
 STACK = [
-    ("LANGUAGES", ["ts", "js", "py"]),
-    ("FRONT END", ["react", "next", "tailwind", "reactquery", "gsap"]),
-    ("BACK END AND DATA", ["node", "nest", "fastapi", "pg", "prisma", "typeorm", "trpc", "supabase"]),
+    ("LANGUAGES", ["ts", "js", "java", "py"]),
+    ("FRONT END", ["react", "next", "angular", "tailwind", "reactquery", "gsap"]),
+    ("BACK END AND DATA", ["node", "nest", "spring", "fastapi", "pg", "rabbitmq", "prisma", "typeorm", "trpc", "supabase"]),
     ("AUTOMATION AND AI", ["agents", "n8n", "whatsapp", "chatbot"]),
-    ("QUALITY AND DELIVERY", ["jest", "vitest", "playwright", "junit", "cicd", "docker"]),
+    ("QUALITY AND DELIVERY", ["jest", "vitest", "playwright", "junit", "cicd", "docker", "kubernetes", "terraform", "aws"]),
     ("DAILY TOOLS", ["linux", "neovim", "git", "pnpm", "claude"]),
 ]
 

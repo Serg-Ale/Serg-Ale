@@ -40,6 +40,8 @@
 
 <p align="center"><sub>Production code lives in private repositories, so these cases describe decisions and outcomes, not source. Happy to go deeper in an interview.</sub></p>
 
+<a href="https://github.com/Serg-Ale/stockrush"><img src="./assets/case-stockrush.svg" width="100%" alt="Case 04, stockrush: open source order and payment platform with limited stock, in development. Java 25, Spring Boot 4 and RabbitMQ with a transactional outbox, idempotent consumers, retries and a dead-letter queue. 200 buyers for 50 units: 50 orders, 150 rejected, stock ends at 0." /></a>
+
 <br/>
 
 <img src="./assets/h-meet.svg" width="100%" alt="Meetings to memory" />
@@ -98,7 +100,7 @@
 
 <img src="./assets/h-stack.svg" width="100%" alt="Stack" />
 
-<img src="./assets/stack.svg" width="100%" alt="Tech stack: TypeScript, JavaScript and Python; React, Next.js, Tailwind, React Query and GSAP; Node.js, NestJS, FastAPI, PostgreSQL, Prisma, TypeORM, tRPC and Supabase; AI agents, n8n, WhatsApp API and chatbots; Jest, Vitest, Playwright, JUnit, CI/CD and Docker; Linux, Neovim, Git, pnpm and Claude Code." />
+<img src="./assets/stack.svg" width="100%" alt="Tech stack: TypeScript, JavaScript, Java and Python; React, Next.js, Angular, Tailwind, React Query and GSAP; Node.js, NestJS, Spring Boot, FastAPI, PostgreSQL, RabbitMQ, Prisma, TypeORM, tRPC and Supabase; AI agents, n8n, WhatsApp API and chatbots; Jest, Vitest, Playwright, JUnit, CI/CD, Docker, Kubernetes, Terraform and AWS; Linux, Neovim, Git, pnpm and Claude Code." />
 
 <br/>
 
