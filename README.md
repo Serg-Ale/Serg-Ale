@@ -94,7 +94,7 @@
 </p>
 <p align="center"><sub><a href="https://github.com/Serg-Ale/matrix-rain"><b>matrix-rain</b></a>: a terminal visualizer with Rain, Pulse and Network modes, 11 themes and a video wall across terminals. Built spec first, in the open. &nbsp;·&nbsp; <a href="https://github.com/Serg-Ale/djscope"><b>djscope</b></a>: live audio analysis for DJs on Linux, with a CDJ-style waveform, LUFS, BPM and Camelot key. Qt and PySide6.</sub></p>
 
-<p align="center"><sub>Also live: <a href="https://gym-stuff-five.vercel.app">gym-stuff</a>, a workout app for one hand, offline first. Off the keyboard I produce music and DJ as <b>SAERIX</b>: <a href="https://soundcloud.com/lxndr_serg">SoundCloud</a> · <a href="https://saerix.vercel.app/en/saerix">site</a>.</sub></p>
+<p align="center"><sub>Also live: <a href="https://gym-stuff-five.vercel.app">gym-stuff</a>, a workout app for one hand, offline first. Off the keyboard I produce music and DJ as <b>SAERIX</b>: <a href="https://soundcloud.com/saerixxx">SoundCloud</a> · <a href="https://saerix.vercel.app/en/saerix">site</a>.</sub></p>
 
 <br/>
 
