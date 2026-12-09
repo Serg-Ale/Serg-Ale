@@ -10,7 +10,10 @@
 
 <br/>
 
-<img src="./assets/proof.svg" width="100%" alt="4+ years shipping web products, from intern to mid-level. Over 80 percent test coverage on Aeon Tech's product. Zero oversold: 200 buyers for 50 units in stockrush. 72 out of 100 on the EF SET English test." />
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/proof-m.svg">
+  <img src="./assets/proof.svg" width="100%" alt="4+ years shipping web products, from intern to mid-level. Over 80 percent test coverage on Aeon Tech's product. Zero oversold: 200 buyers for 50 units in stockrush. 72 out of 100 on the EF SET English test." />
+</picture>
 
 <br/>
 <br/>

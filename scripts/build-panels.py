@@ -250,6 +250,26 @@ def build_proof():
         f.write(svg)
 
 
+def build_proof_mobile():
+    """Narrow 2x2 variant of proof.svg: same tiles, 600 px wide, so the text stays readable on a phone."""
+    gap, w, tile_h = 14, 600, 150
+    tile_w = (w - gap) / 2
+    body = []
+    for i, (value, label, color) in enumerate(PROOF):
+        x = (i % 2) * (tile_w + gap)
+        y = (i // 2) * (tile_h + gap)
+        body.append(f'<rect x="{x + 0.5:.1f}" y="{y + 0.5}" width="{tile_w - 1:.1f}" height="{tile_h - 1}" rx="16" fill="{BG}" stroke="{LINE}"/>')
+        body.append(f'<rect x="{x + 16:.1f}" y="{y + 0.5}" width="{tile_w - 32:.1f}" height="3" rx="1.5" fill="{color}"/>')
+        body.append(t(f"{x + 22:.1f}", y + 68, esc(value), 34, color, MONO, 700))
+        for j, line in enumerate(wrap(label, 18, tile_w - 44)):
+            body.append(t(f"{x + 22:.1f}", y + 104 + j * 24, esc(line), 18, MUTED))
+    h = 2 * tile_h + gap
+    label = "Proof: " + "; ".join(f"{v} {l}" for v, l, _ in PROOF)
+    svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(label)}">{"".join(body)}</svg>\n'
+    with open(os.path.join(ASSETS, "proof-m.svg"), "w", encoding="utf-8") as f:
+        f.write(svg)
+
+
 def waveform(x0, cy, count=26, bar=6, gap=4):
     out = []
     for i in range(count):
@@ -407,6 +427,7 @@ def build_stack():
 if __name__ == "__main__":
     build_headings()
     build_proof()
+    build_proof_mobile()
     build_flow()
     build_how()
     build_path()
