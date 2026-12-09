@@ -31,20 +31,6 @@
 
 <a href="https://github.com/Serg-Ale/stockrush"><picture><source media="(max-width: 700px)" srcset="./assets/case-stockrush-m.svg"><img src="./assets/case-stockrush.svg" width="100%" alt="Case 01, stockrush: open source order and payment platform with limited stock, in development. Java 25, Spring Boot 4 and RabbitMQ with a transactional outbox, idempotent consumers, retries and a dead-letter queue. 200 buyers for 50 units: 50 orders, 150 rejected, stock ends at 0." /></picture></a>
 
-<p align="center">
-  <a href="https://github.com/Serg-Ale/stockrush"><img src="./assets/media/stockrush-race.webp" width="60%" alt="The stockrush demo panel: 120 buyers hit 30 units at once and the result is 30 sold, 90 rejected and a final stock of 0." /></a>
-</p>
-<a href="https://corta-ai-barber.com.br/"><picture><source media="(max-width: 700px)" srcset="./assets/case-corta-m.svg"><img src="./assets/case-corta.svg" width="100%" alt="Case 02, Corta-ai: SaaS for barbershops with scheduling, Pix billing and plan analytics, in pilot with two barbershops, where clients book by chat." /></picture></a>
-
-<a href="https://corta-ai-barber.com.br/"><img src="./assets/shots/corta-dashboard.jpg" width="100%" alt="Corta-ai admin dashboard for the last 30 days: occupancy, completion rate, revenue and a revenue chart." /></a>
-<a href="https://atrium.kaizentechbr.com.br/"><picture><source media="(max-width: 700px)" srcset="./assets/case-kaizen-m.svg"><img src="./assets/case-kaizen.svg" width="100%" alt="Case 03, Kaizen: access control for condominiums, including Atrium, facial access for guests, in development." /></picture></a>
-
-<a href="https://atrium.kaizentechbr.com.br/"><img src="./assets/shots/atrium-hero.jpg" width="100%" alt="Atrium site: a building entrance with a face reader and a stay timeline." /></a>
-<a href="https://aeonaudio.com.br/"><picture><source media="(max-width: 700px)" srcset="./assets/case-aeon-m.svg"><img src="./assets/case-aeon.svg" width="100%" alt="Case 04, Aeon Tech: front end for the Aeon Audio landing, auth and feedback forum." /></picture></a>
-
-<a href="https://aeonaudio.com.br/"><img src="./assets/shots/aeon-hero.jpg" width="100%" alt="Aeon Audio landing hero with the word Connection in large type." /></a>
-<p align="center"><sub>Live: <a href="https://corta-ai-barber.com.br/">corta-ai-barber.com.br</a> · <a href="https://aeonaudio.com.br/">aeonaudio.com.br</a> · <a href="https://atrium.kaizentechbr.com.br/">atrium.kaizentechbr.com.br</a>. The Corta-ai admin screens use fictional demo data. Production code lives in private repositories, so these cases describe decisions and outcomes, not source. Happy to go deeper in an interview.</sub></p>
-
 <br/>
 
 <picture>
