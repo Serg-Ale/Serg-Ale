@@ -23,18 +23,9 @@
 
 <a href="https://aeonaudio.com.br/"><img src="./assets/case-aeon.svg" width="100%" alt="Case 03, Aeon Tech: front end for the Aeon Audio landing, auth and feedback forum." /></a>
 
-<p align="center">
-  <a href="https://corta-ai-barber.com.br/"><img src="./assets/shots/corta-dashboard.jpg" width="49%" alt="Corta-ai admin dashboard for the last 30 days: occupancy, completion rate, revenue and a revenue chart." /></a>
-  <a href="https://corta-ai-barber.com.br/"><img src="./assets/shots/corta-agenda.jpg" width="49%" alt="Corta-ai monthly schedule: a calendar with the appointments per day and the list for the selected day." /></a>
-</p>
-<p align="center">
-  <a href="https://atrium.kaizentechbr.com.br/"><img src="./assets/shots/atrium-hero.jpg" width="49%" alt="Atrium site: a building entrance with a face reader and a stay timeline." /></a>
-  <a href="https://atrium.kaizentechbr.com.br/"><img src="./assets/shots/atrium-fluxo.jpg" width="49%" alt="Atrium page about the flow from the host's link to check-out." /></a>
-</p>
-<p align="center">
-  <a href="https://aeonaudio.com.br/"><img src="./assets/shots/aeon-hero.jpg" width="49%" alt="Aeon Audio landing hero with the word Connection in large type." /></a>
-  <a href="https://aeonaudio.com.br/"><img src="./assets/shots/aeon-manifesto.jpg" width="49%" alt="Aeon Audio manifesto with a large cycling word." /></a>
-</p>
+<a href="https://corta-ai-barber.com.br/"><img src="./assets/shots/corta-dashboard.jpg" width="100%" alt="Corta-ai admin dashboard for the last 30 days: occupancy, completion rate, revenue and a revenue chart." /></a>
+<a href="https://atrium.kaizentechbr.com.br/"><img src="./assets/shots/atrium-hero.jpg" width="100%" alt="Atrium site: a building entrance with a face reader and a stay timeline." /></a>
+<a href="https://aeonaudio.com.br/"><img src="./assets/shots/aeon-hero.jpg" width="100%" alt="Aeon Audio landing hero with the word Connection in large type." /></a>
 
 <p align="center"><sub>Live: <a href="https://corta-ai-barber.com.br/">corta-ai-barber.com.br</a> · <a href="https://aeonaudio.com.br/">aeonaudio.com.br</a> · <a href="https://atrium.kaizentechbr.com.br/">atrium.kaizentechbr.com.br</a>. The Corta-ai admin screens use fictional demo data.</sub></p>
 
@@ -51,16 +42,13 @@
 <img src="./assets/flow.svg" width="100%" alt="The meetings system: two rings capture a call or a video; Huginn transcribes, tells who spoke, cuts chapters and summarizes; memoria searches everything by meaning and Muninn remembers what I promised." />
 
 <p align="center">
-  <img src="./assets/media/anel-chat.jpg" width="49%" alt="The meeting ring floating over the wallpaper with its live chat panel, transcribing a call as it happens." />
-  <a href="./assets/media/anel-assistir.mp4"><img src="./assets/media/anel-assistir.webp" width="49%" alt="The watch ring: a video plays on another monitor while the ring transcribes it live in Portuguese." /></a>
+  <a href="./assets/media/anel-assistir.mp4"><img src="./assets/media/anel-assistir.webp" width="100%" alt="The watch ring: a video plays on another monitor while the ring transcribes it live in Portuguese." /></a>
 </p>
 <p align="center">
-  <img src="./assets/media/huginn-det.jpg" width="49%" alt="Huginn showing the summary of a meeting with the decisions and the actions each person took on." />
-  <img src="./assets/media/huginn-cap.jpg" width="49%" alt="Huginn cutting the same meeting into chapters with a title and a summary for each." />
+  <img src="./assets/media/huginn-det.jpg" width="100%" alt="Huginn showing the summary of a meeting with the decisions and the actions each person took on." />
 </p>
 <p align="center">
-  <img src="./assets/media/huginn-tr.jpg" width="49%" alt="Huginn transcript with the speaker and the time of each line." />
-  <img src="./assets/media/muninn-hoje.jpg" width="49%" alt="Muninn Today screen: one focus card, the queue of promises and what I am waiting on from others." />
+  <img src="./assets/media/muninn-hoje.jpg" width="100%" alt="Muninn Today screen: one focus card, the queue of promises and what I am waiting on from others." />
 </p>
 
 <p align="center"><sub>The Huginn and Muninn screens use demo data: a synthetic meeting about an invented café, processed for real by the pipeline. The watch ring is transcribing a public video. Huginn and Muninn are private repositories for now. The rings are built on top of <a href="https://github.com/peteonrails/hushnote">hushnote</a>, an open source recorder, and Huginn reads its meetings. Speech runs on <a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp</a> and <a href="https://github.com/pyannote/pyannote-audio">pyannote</a>.</sub></p>
@@ -69,17 +57,13 @@
 
 <img src="./assets/h-desk.svg" width="100%" alt="A desktop that follows the wallpaper" />
 
-<p align="center"><sub><b>Noir</b> is the theme deck of my KDE desktop: an endless arc of cards, one per flavor, each with its own palette. Pick one and the system recolors. <b>Thema</b> does the same for the apps: it takes the accent from the wallpaper and hands it to Claude Desktop and Spotify. Noir repaints the rest of the system: window borders, the panel, terminals and Qt apps.</sub></p>
+<p align="center"><sub><b>Noir</b> is a theme system I designed for my KDE desktop. I pick a wallpaper, or a flavor from a deck of cards, and the whole system follows: window borders, the panel, terminals and Qt apps. Each flavor is a palette I tune by hand. <b>Thema</b> carries the same accent from the wallpaper into Claude Desktop and Spotify, apps that have no theme API.</sub></p>
 
 <p align="center">
   <a href="./assets/media/deck-ciclo.mp4"><img src="./assets/media/deck-ciclo.webp" width="100%" alt="The Noir theme deck cycling through five flavors, with the interface color following the center card." /></a>
 </p>
 <p align="center">
-  <a href="./assets/media/noir-ciclo.mp4"><img src="./assets/media/noir-ciclo-poster.jpg" width="100%" alt="One wallpaper change recoloring Claude Desktop, btop, matrix-rain, the window borders and the top bar at once." /></a>
-</p>
-<p align="center">
-  <img src="./assets/media/noir-atalhos.jpg" width="49%" alt="Noir shortcut map: 213 shortcuts grouped by what you want to do, opened with Super+Ctrl+/." />
-  <img src="./assets/media/noir-vermelho.jpg" width="49%" alt="Claude Desktop, btop and matrix-rain tinted by a red wallpaper." />
+  <a href="./assets/media/noir-ciclo.mp4"><img src="./assets/media/noir-ciclo.webp" width="100%" alt="One wallpaper change recoloring Claude Desktop, btop, matrix-rain, the window borders and the top bar at once." /></a>
 </p>
 
 <p align="center"><sub>Noir is a private repository for now. The Claude Desktop module of Thema is unofficial: it is not made, endorsed or supported by Anthropic, and I do not use it with a work account.</sub></p>
@@ -89,10 +73,13 @@
 <img src="./assets/h-open.svg" width="100%" alt="In the open" />
 
 <p align="center">
-  <a href="https://github.com/Serg-Ale/matrix-rain"><a href="./assets/media/mr-pulse.mp4"><img src="./assets/media/mr-pulse.webp" width="49%" alt="matrix-rain in Pulse mode: dense concentric rings of Katakana." /></a></a>
-  <a href="https://github.com/Serg-Ale/djscope"><img src="./assets/media/dj-overview.jpg" width="49%" alt="djscope: a live audio analysis panel for DJs with a 3-band waveform, spectrum, Camelot key wheel and loudness meters." /></a>
+  <a href="https://github.com/Serg-Ale/matrix-rain"><img src="./assets/media/mr-pulse.webp" width="100%" alt="matrix-rain in Pulse mode: dense concentric rings of Katakana." /></a>
 </p>
-<p align="center"><sub><a href="https://github.com/Serg-Ale/matrix-rain"><b>matrix-rain</b></a>: a terminal visualizer with Rain, Pulse and Network modes, 11 themes and a video wall across terminals. Built spec first, in the open. &nbsp;·&nbsp; <a href="https://github.com/Serg-Ale/djscope"><b>djscope</b></a>: live audio analysis for DJs on Linux, with a CDJ-style waveform, LUFS, BPM and Camelot key. Qt and PySide6.</sub></p>
+<p align="center"><sub><a href="https://github.com/Serg-Ale/matrix-rain"><b>matrix-rain</b></a>: a terminal that dreams in code. Rain, Pulse and Network are three ways to draw the same falling glyphs, and the video wall spreads one animation across several terminals. Built spec first, in the open.</sub></p>
+<p align="center">
+  <a href="https://github.com/Serg-Ale/djscope"><img src="./assets/media/dj-overview.jpg" width="100%" alt="djscope: a live audio analysis panel for DJs with a 3-band waveform, spectrum, Camelot key wheel and loudness meters." /></a>
+</p>
+<p align="center"><sub><a href="https://github.com/Serg-Ale/djscope"><b>djscope</b></a>: an instrument panel for mixing. It started as a terminal dashboard inspired by MiniMeters, and became a Qt app when a grid of characters could not reach the look I wanted. It shows, at a glance, what decides the next track: tempo, key and where the phrase ends. Qt and PySide6.</sub></p>
 
 <p align="center"><sub>Also live: <a href="https://gym-stuff-five.vercel.app">gym-stuff</a>, a workout app for one hand, offline first. Off the keyboard I produce music and DJ as <b>SAERIX</b>: <a href="https://soundcloud.com/saerixxx">SoundCloud</a> · <a href="https://saerix.vercel.app/en/saerix">site</a>.</sub></p>
 
