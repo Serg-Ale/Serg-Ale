@@ -77,9 +77,6 @@
 <p align="center">
   <a href="./assets/media/deck-ciclo.mp4"><img src="./assets/media/deck-ciclo.webp" width="100%" alt="The Noir theme deck cycling through five flavors, with the interface color following the center card." /></a>
 </p>
-<p align="center">
-  <a href="./assets/media/noir-ciclo.mp4"><img src="./assets/media/noir-ciclo.webp" width="100%" alt="One wallpaper change recoloring Claude Desktop, btop, matrix-rain, the window borders and the top bar at once." /></a>
-</p>
 
 <p align="center"><sub>Noir is a private repository for now. The Claude Desktop module of Thema is unofficial: it is not made, endorsed or supported by Anthropic, and I do not use it with a work account.</sub></p>
 
