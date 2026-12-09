@@ -52,7 +52,7 @@
 
 <p align="center">
   <img src="./assets/media/anel-chat.jpg" width="49%" alt="The meeting ring floating over the wallpaper with its live chat panel, transcribing a call as it happens." />
-  <a href="./assets/media/anel-assistir.mp4"><img src="./assets/media/anel-assistir-poster.jpg" width="49%" alt="The watch ring: a video plays on another monitor while the ring transcribes it live in Portuguese. (click to play the video)" /></a>
+  <a href="./assets/media/anel-assistir.mp4"><img src="./assets/media/anel-assistir.webp" width="49%" alt="The watch ring: a video plays on another monitor while the ring transcribes it live in Portuguese." /></a>
 </p>
 <p align="center">
   <img src="./assets/media/huginn-det.jpg" width="49%" alt="Huginn showing the summary of a meeting with the decisions and the actions each person took on." />
@@ -72,10 +72,10 @@
 <p align="center"><sub><b>Noir</b> is the theme deck of my KDE desktop: an endless arc of cards, one per flavor, each with its own palette. Pick one and the system recolors. <b>Thema</b> does the same for the apps: it takes the accent from the wallpaper and hands it to Claude Desktop and Spotify. Noir repaints the rest of the system: window borders, the panel, terminals and Qt apps.</sub></p>
 
 <p align="center">
-  <a href="./assets/media/deck-ciclo.mp4"><img src="./assets/media/deck-ciclo-poster.jpg" width="100%" alt="The Noir theme deck cycling through five flavors, with the interface color following the center card. (click to play the video)" /></a>
+  <a href="./assets/media/deck-ciclo.mp4"><img src="./assets/media/deck-ciclo.webp" width="100%" alt="The Noir theme deck cycling through five flavors, with the interface color following the center card." /></a>
 </p>
 <p align="center">
-  <a href="./assets/media/noir-ciclo.mp4"><img src="./assets/media/noir-ciclo-poster.jpg" width="100%" alt="One wallpaper change recoloring Claude Desktop, btop, matrix-rain, the window borders and the top bar at once. (click to play the video)" /></a>
+  <a href="./assets/media/noir-ciclo.mp4"><img src="./assets/media/noir-ciclo-poster.jpg" width="100%" alt="One wallpaper change recoloring Claude Desktop, btop, matrix-rain, the window borders and the top bar at once." /></a>
 </p>
 <p align="center">
   <img src="./assets/media/noir-atalhos.jpg" width="49%" alt="Noir shortcut map: 213 shortcuts grouped by what you want to do, opened with Super+Ctrl+/." />
@@ -89,7 +89,7 @@
 <img src="./assets/h-open.svg" width="100%" alt="In the open" />
 
 <p align="center">
-  <a href="https://github.com/Serg-Ale/matrix-rain"><a href="./assets/media/mr-pulse.mp4"><img src="./assets/media/mr-pulse-poster.jpg" width="49%" alt="matrix-rain in Pulse mode: dense concentric rings of Katakana. (click to play the video)" /></a></a>
+  <a href="https://github.com/Serg-Ale/matrix-rain"><a href="./assets/media/mr-pulse.mp4"><img src="./assets/media/mr-pulse.webp" width="49%" alt="matrix-rain in Pulse mode: dense concentric rings of Katakana." /></a></a>
   <a href="https://github.com/Serg-Ale/djscope"><img src="./assets/media/dj-overview.jpg" width="49%" alt="djscope: a live audio analysis panel for DJs with a 3-band waveform, spectrum, Camelot key wheel and loudness meters." /></a>
 </p>
 <p align="center"><sub><a href="https://github.com/Serg-Ale/matrix-rain"><b>matrix-rain</b></a>: a terminal visualizer with Rain, Pulse and Network modes, 11 themes and a video wall across terminals. Built spec first, in the open. &nbsp;·&nbsp; <a href="https://github.com/Serg-Ale/djscope"><b>djscope</b></a>: live audio analysis for DJs on Linux, with a CDJ-style waveform, LUFS, BPM and Camelot key. Qt and PySide6.</sub></p>
