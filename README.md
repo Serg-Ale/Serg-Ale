@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="Sérgio Alexandre. Full-stack engineer who owns the problem, not just the ticket." width="100%" />
+  <img src="./assets/hero.svg" alt="Sérgio Alexandre. Full-stack engineer building reliable systems and applied AI." width="100%" />
 </p>
 
 <p align="center">
@@ -7,6 +7,17 @@
   <a href="mailto:sergioalexandre0716@gmail.com"><img src="./assets/p-email.svg" height="44" alt="Email" /></a>
   <a href="https://saerix.vercel.app/en/dev"><img src="./assets/p-site.svg" height="44" alt="Portfolio" /></a>
 </p>
+
+<h3 align="center">Full-Stack Engineer (Mid-Level) · React · TypeScript · Node.js · Java · Python</h3>
+
+<p align="center">Full-stack engineer with 4+ years shipping web products: a SaaS for barbershops in pilot, access control for condominiums and an order platform that never oversells. I build systems that stay correct under load, and AI features with controls: validated structured output, quotes checked against the source, a human in the loop where a mistake is expensive.</p>
+
+- **Stockrush** (open source, Java 25, Spring Boot 4, RabbitMQ): 200 buyers fight for 50 units and exactly 50 orders are created, with stock ending at 0. After a load test found an outbox bottleneck, end-to-end throughput went from 73 to 286 orders per second (3.9x). Line coverage is above 90% in both services.
+- **Corta-ai** (Aeon Tech, Next.js, NestJS, PostgreSQL): scheduling, Pix billing, roles and plan analytics for barbershops, in pilot with two shops, with over 80% test coverage.
+- **Huginn** (own project, Python, FastAPI, React): a local meeting studio on whisper.cpp and Ollama where every quote in the summary is checked against the transcript, and the stage fails if the model cites something that was not said.
+- **Kaizen** (partner developer): access control for condominiums that unifies hardware from several vendors behind one flow.
+
+<p align="center"><sub>Open to mid-level full-stack roles, remote or in Londrina. <a href="mailto:sergioalexandre0716@gmail.com">sergioalexandre0716@gmail.com</a></sub></p>
 
 <br/>
 
@@ -23,21 +34,29 @@
   <img src="./assets/h-cases.svg" width="100%" alt="Case studies" />
 </picture>
 
-<a href="https://corta-ai-barber.com.br/"><picture><source media="(max-width: 700px)" srcset="./assets/case-corta-m.svg"><img src="./assets/case-corta.svg" width="100%" alt="Case 01, Corta-ai: SaaS for barbershops with scheduling, Pix billing and plan analytics, in pilot with two barbershops, where clients book by chat." /></picture></a>
+<a href="https://github.com/Serg-Ale/stockrush"><picture><source media="(max-width: 700px)" srcset="./assets/case-stockrush-m.svg"><img src="./assets/case-stockrush.svg" width="100%" alt="Case 01, stockrush: open source order and payment platform with limited stock, in development. Java 25, Spring Boot 4 and RabbitMQ with a transactional outbox, idempotent consumers, retries and a dead-letter queue. 200 buyers for 50 units: 50 orders, 150 rejected, stock ends at 0." /></picture></a>
 
-<a href="https://atrium.kaizentechbr.com.br/"><picture><source media="(max-width: 700px)" srcset="./assets/case-kaizen-m.svg"><img src="./assets/case-kaizen.svg" width="100%" alt="Case 02, Kaizen: access control for condominiums, including Atrium, facial access for guests, in development." /></picture></a>
+<p align="center">
+  <a href="https://github.com/Serg-Ale/stockrush"><img src="./assets/media/stockrush-race.webp" width="60%" alt="The stockrush demo panel: 120 buyers hit 30 units at once and the result is 30 sold, 90 rejected and a final stock of 0." /></a>
+</p>
+<p align="center"><sub><a href="https://github.com/Serg-Ale/stockrush"><b>stockrush</b></a>: Java 25, Spring Boot 4, RabbitMQ with a transactional outbox, idempotent consumers and a dead-letter queue, PostgreSQL, Angular, Testcontainers, Prometheus and Terraform. Every claim is backed by a test or an ADR in the repo.</sub></p>
 
-<a href="https://aeonaudio.com.br/"><picture><source media="(max-width: 700px)" srcset="./assets/case-aeon-m.svg"><img src="./assets/case-aeon.svg" width="100%" alt="Case 03, Aeon Tech: front end for the Aeon Audio landing, auth and feedback forum." /></picture></a>
+<a href="https://corta-ai-barber.com.br/"><picture><source media="(max-width: 700px)" srcset="./assets/case-corta-m.svg"><img src="./assets/case-corta.svg" width="100%" alt="Case 02, Corta-ai: SaaS for barbershops with scheduling, Pix billing and plan analytics, in pilot with two barbershops, where clients book by chat." /></picture></a>
 
 <a href="https://corta-ai-barber.com.br/"><img src="./assets/shots/corta-dashboard.jpg" width="100%" alt="Corta-ai admin dashboard for the last 30 days: occupancy, completion rate, revenue and a revenue chart." /></a>
-<a href="https://atrium.kaizentechbr.com.br/"><img src="./assets/shots/atrium-hero.jpg" width="100%" alt="Atrium site: a building entrance with a face reader and a stay timeline." /></a>
-<a href="https://aeonaudio.com.br/"><img src="./assets/shots/aeon-hero.jpg" width="100%" alt="Aeon Audio landing hero with the word Connection in large type." /></a>
+<p align="center"><sub><a href="https://corta-ai-barber.com.br/"><b>Corta-ai</b></a>: Next.js, NestJS, PostgreSQL, n8n, Pix billing and WhatsApp. The admin screens use fictional demo data.</sub></p>
 
-<p align="center"><sub>Live: <a href="https://corta-ai-barber.com.br/">corta-ai-barber.com.br</a> · <a href="https://aeonaudio.com.br/">aeonaudio.com.br</a> · <a href="https://atrium.kaizentechbr.com.br/">atrium.kaizentechbr.com.br</a>. The Corta-ai admin screens use fictional demo data.</sub></p>
+<a href="https://atrium.kaizentechbr.com.br/"><picture><source media="(max-width: 700px)" srcset="./assets/case-kaizen-m.svg"><img src="./assets/case-kaizen.svg" width="100%" alt="Case 03, Kaizen: access control for condominiums, including Atrium, facial access for guests, in development." /></picture></a>
+
+<a href="https://atrium.kaizentechbr.com.br/"><img src="./assets/shots/atrium-hero.jpg" width="100%" alt="Atrium site: a building entrance with a face reader and a stay timeline." /></a>
+<p align="center"><sub><a href="https://atrium.kaizentechbr.com.br/"><b>Kaizen</b></a>: NestJS, Next.js, Prisma, Hikvision and Control iD.</sub></p>
+
+<a href="https://aeonaudio.com.br/"><picture><source media="(max-width: 700px)" srcset="./assets/case-aeon-m.svg"><img src="./assets/case-aeon.svg" width="100%" alt="Case 04, Aeon Tech: front end for the Aeon Audio landing, auth and feedback forum." /></picture></a>
+
+<a href="https://aeonaudio.com.br/"><img src="./assets/shots/aeon-hero.jpg" width="100%" alt="Aeon Audio landing hero with the word Connection in large type." /></a>
+<p align="center"><sub><a href="https://aeonaudio.com.br/"><b>Aeon Audio</b></a>: Next.js landing, auth and feedback forum.</sub></p>
 
 <p align="center"><sub>Production code lives in private repositories, so these cases describe decisions and outcomes, not source. Happy to go deeper in an interview.</sub></p>
-
-<a href="https://github.com/Serg-Ale/stockrush"><picture><source media="(max-width: 700px)" srcset="./assets/case-stockrush-m.svg"><img src="./assets/case-stockrush.svg" width="100%" alt="Case 04, stockrush: open source order and payment platform with limited stock, in development. Java 25, Spring Boot 4 and RabbitMQ with a transactional outbox, idempotent consumers, retries and a dead-letter queue. 200 buyers for 50 units: 50 orders, 150 rejected, stock ends at 0." /></picture></a>
 
 <br/>
 
@@ -110,6 +129,8 @@
   <img src="./assets/stack.svg" width="100%" alt="Tech stack: TypeScript, JavaScript, Java and Python; React, Next.js, Angular, Tailwind, React Query and GSAP; Node.js, NestJS, Spring Boot, FastAPI, PostgreSQL, RabbitMQ, Prisma, TypeORM, tRPC and Supabase; AI agents, n8n, WhatsApp API and chatbots; Jest, Vitest, Playwright, JUnit, CI/CD, Docker, Kubernetes, Terraform and AWS; Linux, Neovim, Git, pnpm and Claude Code." />
 </picture>
 
+<p align="center"><sub>TypeScript · JavaScript · Java · Python · React · Next.js · Angular · Node.js · NestJS · Spring Boot · FastAPI · PostgreSQL · RabbitMQ · Prisma · Docker · Kubernetes · Terraform · AWS · Jest · JUnit · Playwright · Ollama · embeddings · MCP</sub></p>
+
 <br/>
 
 <picture>
@@ -135,6 +156,8 @@
   <source media="(max-width: 700px)" srcset="./assets/trajectory-m.svg">
   <img src="./assets/trajectory.svg" width="100%" alt="School with Alura and Java, 2022 intern at TCS, 2023 analyst at TCS, 2024 junior at Aeon Tech, 2026 mid-level at Aeon Tech and partner developer at Kaizen." />
 </picture>
+
+<p align="center"><sub><b>Aeon Tech</b>, full-stack developer, 2024 to today (Corta-ai, Aeon Audio) · <b>Kaizen</b>, partner developer, 2026 to today · <b>TCS</b>, analyst and earlier intern, 2022 to 2023 (Java, Spring Boot, Node.js; production support for a large retail chain) · Systems Analysis and Development at UTFPR, in progress.</sub></p>
 
 <br/>
 
