@@ -23,11 +23,11 @@
   <img src="./assets/h-cases.svg" width="100%" alt="Case studies" />
 </picture>
 
-<a href="https://corta-ai-barber.com.br/"><img src="./assets/case-corta.svg" width="100%" alt="Case 01, Corta-ai: SaaS for barbershops with scheduling, Pix billing and plan analytics, in pilot with two barbershops, where clients book by chat." /></a>
+<a href="https://corta-ai-barber.com.br/"><picture><source media="(max-width: 700px)" srcset="./assets/case-corta-m.svg"><img src="./assets/case-corta.svg" width="100%" alt="Case 01, Corta-ai: SaaS for barbershops with scheduling, Pix billing and plan analytics, in pilot with two barbershops, where clients book by chat." /></picture></a>
 
-<a href="https://atrium.kaizentechbr.com.br/"><img src="./assets/case-kaizen.svg" width="100%" alt="Case 02, Kaizen: access control for condominiums, including Atrium, facial access for guests, in development." /></a>
+<a href="https://atrium.kaizentechbr.com.br/"><picture><source media="(max-width: 700px)" srcset="./assets/case-kaizen-m.svg"><img src="./assets/case-kaizen.svg" width="100%" alt="Case 02, Kaizen: access control for condominiums, including Atrium, facial access for guests, in development." /></picture></a>
 
-<a href="https://aeonaudio.com.br/"><img src="./assets/case-aeon.svg" width="100%" alt="Case 03, Aeon Tech: front end for the Aeon Audio landing, auth and feedback forum." /></a>
+<a href="https://aeonaudio.com.br/"><picture><source media="(max-width: 700px)" srcset="./assets/case-aeon-m.svg"><img src="./assets/case-aeon.svg" width="100%" alt="Case 03, Aeon Tech: front end for the Aeon Audio landing, auth and feedback forum." /></picture></a>
 
 <a href="https://corta-ai-barber.com.br/"><img src="./assets/shots/corta-dashboard.jpg" width="100%" alt="Corta-ai admin dashboard for the last 30 days: occupancy, completion rate, revenue and a revenue chart." /></a>
 <a href="https://atrium.kaizentechbr.com.br/"><img src="./assets/shots/atrium-hero.jpg" width="100%" alt="Atrium site: a building entrance with a face reader and a stay timeline." /></a>
@@ -37,7 +37,7 @@
 
 <p align="center"><sub>Production code lives in private repositories, so these cases describe decisions and outcomes, not source. Happy to go deeper in an interview.</sub></p>
 
-<a href="https://github.com/Serg-Ale/stockrush"><img src="./assets/case-stockrush.svg" width="100%" alt="Case 04, stockrush: open source order and payment platform with limited stock, in development. Java 25, Spring Boot 4 and RabbitMQ with a transactional outbox, idempotent consumers, retries and a dead-letter queue. 200 buyers for 50 units: 50 orders, 150 rejected, stock ends at 0." /></a>
+<a href="https://github.com/Serg-Ale/stockrush"><picture><source media="(max-width: 700px)" srcset="./assets/case-stockrush-m.svg"><img src="./assets/case-stockrush.svg" width="100%" alt="Case 04, stockrush: open source order and payment platform with limited stock, in development. Java 25, Spring Boot 4 and RabbitMQ with a transactional outbox, idempotent consumers, retries and a dead-letter queue. 200 buyers for 50 units: 50 orders, 150 rejected, stock ends at 0." /></picture></a>
 
 <br/>
 
