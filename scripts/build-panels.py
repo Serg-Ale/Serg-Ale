@@ -77,7 +77,7 @@ FLOW = [
 PROOF = [
     ("4+ years", "shipping web products, from intern to mid-level", ORANGE),
     (">80%", "test coverage on Aeon Tech's product", TEAL),
-    ("Mid-level", "since March 2026, at Aeon Tech", ORANGE),
+    ("0 oversold", "200 buyers, 50 units, in stockrush", ORANGE),
     ("72/100", "on the EF SET English test", TEAL),
 ]
 
