@@ -424,6 +424,165 @@ def build_stack():
     write("stack", w, y + 32 + 20, "".join(body), "Tech stack: " + "; ".join(f"{r.lower()}: " + ", ".join(NAMES[k] for k in ks) for r, ks in STACK))
 
 
+# ---------------------------------------------------------------- phone variants (600 px wide, bigger type)
+# GitHub has no responsive CSS, so the README uses <picture> with a max-width media query to pick these files.
+MW = 600
+
+
+def svg_m(name, h, body, label, frame=True):
+    frame_el = f'<rect x="0.5" y="0.5" width="{MW - 1}" height="{h - 1}" rx="18" fill="{BG}" stroke="{LINE}"/>' if frame else ""
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {MW} {h}" role="img" aria-label="{esc(label)}">'
+           f'{frame_el}{body}</svg>\n')
+    with open(os.path.join(ASSETS, name + "-m.svg"), "w", encoding="utf-8") as f:
+        f.write(svg)
+
+
+def build_headings_mobile():
+    for name, num, title in HEADINGS:
+        line_x = int(60 + len(title) * 13.2 + 18)
+        body = (f'{t(20, 34, num, 13, ORANGE, MONO)}{t(56, 36, esc(title), 22, TEXT, MONO, 700)}')
+        if line_x < MW - 24:
+            body += f'<line x1="{line_x}" y1="28" x2="{MW - 20}" y2="28" stroke="{LINE}" stroke-width="1"/>'
+        svg_m(name, 52, body, title)
+
+
+def build_flow_mobile():
+    body, y = [], 20
+    bw, x = MW - 40, 20
+    groups = FLOW
+    for gi, (label, boxes) in enumerate(groups):
+        body.append(t(x, y + 12, label, 13, MUTED, MONO, None, 3))
+        y += 28
+        for title, text_, stack_, color in boxes:
+            lines = wrap(text_, 17, bw - 40)
+            bh = 40 + 8 + len(lines) * 23 + 14 + 24
+            body.append(f'<rect x="{x}" y="{y}" width="{bw}" height="{bh}" rx="14" fill="{DARK}" stroke="{LINE}"/>')
+            body.append(f'<rect x="{x + 16}" y="{y}" width="{bw - 32}" height="3" rx="1.5" fill="{color}"/>')
+            body.append(t(x + 20, y + 36, esc(title), 24, TEXT, SANS, 700))
+            for i, line in enumerate(lines):
+                body.append(t(x + 20, y + 68 + i * 23, esc(line), 17, MUTED))
+            body.append(t(x + 20, y + bh - 16, esc(stack_), 13, color, MONO))
+            y += bh + 12
+        if gi < len(groups) - 1:
+            cx = MW / 2
+            body.append(f'<polygon points="{cx - 9},{y + 2} {cx + 9},{y + 2} {cx},{y + 15}" fill="{MUTED}"/>')
+            y += 30
+    svg_m("flow", y + 8, "".join(body), "The meetings system: two rings capture a call or a video; Huginn transcribes, tells who spoke, cuts chapters and "
+          "summarizes; memoria searches everything by meaning and Muninn remembers what I promised.", frame=False)
+
+
+def build_how_mobile():
+    m = 24
+    body = []
+    body.append(t(m, 64, f'<tspan fill="{ORANGE}">{HOW_TITLE[0]}</tspan>{esc(HOW_TITLE[1])}', 32, TEXT, SANS, 800))
+    tag, y = paragraph(m, 100, HOW_TAGLINE, 18, MUTED, MW - 2 * m, 26)
+    body.append(tag)
+    my = y + 34
+    body.append(f'<circle cx="{m + 26}" cy="{my}" r="26" fill="{ORANGE}"/>')
+    body.append(f'<circle cx="{m + 26}" cy="{my}" r="26" fill="none" stroke="{ORANGE}" stroke-opacity="0.5">'
+                f'<animate attributeName="r" values="26;40;26" dur="2.4s" repeatCount="indefinite"/>'
+                f'<animate attributeName="stroke-opacity" values="0.5;0;0.5" dur="2.4s" repeatCount="indefinite"/></circle>')
+    body.append(icon("mic", m + 12, my - 14, 28, "#0D0D0F"))
+    body.append(t(m + 70, my + 6, "I TALK", 14, ORANGE, MONO, None, 2))
+    y = my + 60
+    body.append(t(m, y, "THEN THE SAME FIVE STEPS, EVERY TIME", 13, MUTED, MONO, None, 1))
+    y += 18
+    body.append(f'<line x1="{m + 22}" y1="{y + 22}" x2="{m + 22}" y2="{y + 22 + 62 * (len(PIPELINE) - 1)}" stroke="{LINE}" stroke-width="2"/>')
+    for key, skill, title in PIPELINE:
+        cy = y + 22
+        body.append(f'<circle cx="{m + 22}" cy="{cy}" r="22" fill="{DARK}" stroke="{ORANGE}" stroke-width="2"/>')
+        body.append(icon(key, m + 12, cy - 10, 20, ORANGE))
+        body.append(t(m + 60, cy - 2, esc(skill), 17, TEXT, MONO, 700))
+        body.append(t(m + 60, cy + 20, esc(title), 16, MUTED))
+        y += 62
+    y += 24
+    body.append(f'<line x1="{m}" y1="{y}" x2="{MW - m}" y2="{y}" stroke="{LINE}" stroke-width="1"/>')
+    y += 8
+    for i, (title, text_, color) in enumerate(PRINCIPLES):
+        body.append(t(m, y + 34, f"0{i + 1}", 13, color, MONO, None, 2))
+        ty = y + 62
+        for line in wrap(title, 22, MW - 2 * m, 0.52):
+            body.append(t(m, ty, esc(line), 22, TEXT, SANS, 700))
+            ty += 28
+        para, ty = paragraph(m, ty + 4, text_, 17, MUTED, MW - 2 * m, 24)
+        body.append(para)
+        y = ty + 16
+    svg_m("how", y + 8, "".join(body),
+          "How I work, speak-driven development: I talk, Claude asks, and the spec comes out of the conversation. "
+          "Grill the plan, write the spec, cut the tickets, test first, review in a clean context.")
+
+
+def build_path_mobile():
+    m, tx = 24, 56
+    body = []
+    intro, y = paragraph(m, 40, PATH_INTRO, 18, TEXT, MW - 2 * m, 27)
+    body.append(intro)
+    top = y + 20
+    entries, y = [], top
+    for i, (year, org, level, text_) in enumerate(PATH):
+        now = i == len(PATH) - 1
+        color = TEAL if now else ORANGE
+        e = [f'<circle cx="{m + 8}" cy="{y + 6}" r="8" fill="{DARK}" stroke="{color}" stroke-width="3"/>',
+             t(tx, y + 12, year, 15, color, MONO, None, 2)]
+        ty = y + 42
+        for line in wrap(org, 22, MW - tx - m, 0.5):
+            e.append(t(tx, ty, esc(line), 22, TEXT, SANS, 700))
+            ty += 28
+        if level:
+            e.append(t(tx, ty, level, 13, color, MONO, None, 2))
+            ty += 24
+        para, ty = paragraph(tx, ty + 2, text_, 16, MUTED, MW - tx - m, 23)
+        e.append(para)
+        entries.append("".join(e))
+        y = ty + 22
+    body.append(f'<line x1="{m + 8}" y1="{top + 6}" x2="{m + 8}" y2="{y - 30}" stroke="{LINE}" stroke-width="2"/>')
+    body.extend(entries)
+    svg_m("trajectory", y + 8, "".join(body),
+          "Path: school with Alura and Java, 2022 intern at TCS, 2023 analyst at TCS, 2024 junior at Aeon Tech, "
+          "2026 mid-level at Aeon Tech and partner developer at Kaizen.")
+
+
+def build_stack_mobile():
+    m, tile, pitch, per = 24, 60, 110, 5
+    body, y = [], 24
+    for row_label, keys in STACK:
+        body.append(t(m, y + 12, esc(row_label), 13, MUTED, MONO, None, 1.5))
+        y += 28
+        for r in range(0, len(keys), per):
+            for i, key in enumerate(keys[r:r + per]):
+                x = m + i * pitch
+                color = BRAND[key]
+                body.append(f'<rect x="{x}" y="{y}" width="{tile}" height="{tile}" rx="14" fill="{color}" fill-opacity="0.09" stroke="{color}" stroke-opacity="0.35"/>')
+                body.append(icon(key, x + 15, y + 15, 30, color))
+                body.append(t(x + tile / 2, y + tile + 20, esc(NAMES[key]), 14, MUTED, SANS, None, None, "middle"))
+            y += tile + 38
+        body.append(f'<line x1="{m}" y1="{y - 4}" x2="{MW - m}" y2="{y - 4}" stroke="{LINE}" stroke-width="1"/>')
+        y += 22
+    svg_m("stack", y, "".join(body), "Tech stack: " + "; ".join(f"{r.lower()}: " + ", ".join(NAMES[k] for k in ks) for r, ks in STACK))
+
+
+def build_community_mobile():
+    gap, body, y = 14, [], 0
+    for period, org, role, text_, color in COMMUNITY:
+        inner = [t(24, y + 40, esc(period.upper()), 13, color, MONO, None, 2)]
+        ty = y + 74
+        for line in wrap(org, 24, MW - 48, 0.52):
+            inner.append(t(24, ty, esc(line), 24, TEXT, SANS, 700))
+            ty += 30
+        for line in wrap(role, 17, MW - 48, 0.52):
+            inner.append(t(24, ty, esc(line), 17, color, SANS, 700))
+            ty += 23
+        para, ty = paragraph(24, ty + 10, text_, 16, MUTED, MW - 48, 23)
+        inner.append(para)
+        h = ty + 24 - y
+        body.append(f'<rect x="0.5" y="{y + 0.5}" width="{MW - 1}" height="{h - 1}" rx="16" fill="{BG}" stroke="{LINE}"/>')
+        body.append(f'<rect x="16" y="{y + 0.5}" width="{MW - 32}" height="3" rx="1.5" fill="{color}"/>')
+        body.append("".join(inner))
+        y += h + gap
+    svg_m("community", y - gap, "".join(body),
+          "Community and leadership: " + " ".join(f"{r}, {o}, {p}. {x}" for p, o, r, x, _ in COMMUNITY), frame=False)
+
+
 if __name__ == "__main__":
     build_headings()
     build_proof()
@@ -433,4 +592,10 @@ if __name__ == "__main__":
     build_path()
     build_stack()
     build_community()
+    build_headings_mobile()
+    build_flow_mobile()
+    build_how_mobile()
+    build_path_mobile()
+    build_stack_mobile()
+    build_community_mobile()
     print("built:", ", ".join(n for n, *_ in HEADINGS), "proof, flow, how, trajectory, stack")

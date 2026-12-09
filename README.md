@@ -18,7 +18,10 @@
 <br/>
 <br/>
 
-<img src="./assets/h-cases.svg" width="100%" alt="Case studies" />
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/h-cases-m.svg">
+  <img src="./assets/h-cases.svg" width="100%" alt="Case studies" />
+</picture>
 
 <a href="https://corta-ai-barber.com.br/"><img src="./assets/case-corta.svg" width="100%" alt="Case 01, Corta-ai: SaaS for barbershops with scheduling, Pix billing and plan analytics, in pilot with two barbershops, where clients book by chat." /></a>
 
@@ -38,11 +41,17 @@
 
 <br/>
 
-<img src="./assets/h-meet.svg" width="100%" alt="Meetings to memory" />
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/h-meet-m.svg">
+  <img src="./assets/h-meet.svg" width="100%" alt="Meetings to memory" />
+</picture>
 
 <p align="center"><sub>Four of my own projects that feed each other: a ring that listens, a studio that understands, a search that remembers and an assistant that follows up. All of them run on my machine.</sub></p>
 
-<img src="./assets/flow.svg" width="100%" alt="The meetings system: two rings capture a call or a video; Huginn transcribes, tells who spoke, cuts chapters and summarizes; memoria searches everything by meaning and Muninn remembers what I promised." />
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/flow-m.svg">
+  <img src="./assets/flow.svg" width="100%" alt="The meetings system: two rings capture a call or a video; Huginn transcribes, tells who spoke, cuts chapters and summarizes; memoria searches everything by meaning and Muninn remembers what I promised." />
+</picture>
 
 <p align="center">
   <a href="./assets/media/anel-assistir.mp4"><img src="./assets/media/anel-assistir.webp" width="100%" alt="The watch ring: a video plays on another monitor while the ring transcribes it live in Portuguese." /></a>
@@ -58,7 +67,10 @@
 
 <br/>
 
-<img src="./assets/h-desk.svg" width="100%" alt="A desktop that follows the wallpaper" />
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/h-desk-m.svg">
+  <img src="./assets/h-desk.svg" width="100%" alt="A desktop that follows the wallpaper" />
+</picture>
 
 <p align="center"><sub><b>Noir</b> is a theme system I designed for my KDE desktop. I pick a wallpaper, or a flavor from a deck of cards, and the whole system follows: window borders, the panel, terminals and Qt apps. Each flavor is a palette I tune by hand. <b>Thema</b> carries the same accent from the wallpaper into Claude Desktop and Spotify, apps that have no theme API.</sub></p>
 
@@ -73,7 +85,10 @@
 
 <br/>
 
-<img src="./assets/h-open.svg" width="100%" alt="In the open" />
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/h-open-m.svg">
+  <img src="./assets/h-open.svg" width="100%" alt="In the open" />
+</picture>
 
 <p align="center">
   <a href="https://github.com/Serg-Ale/matrix-rain"><img src="./assets/media/mr-pulse.webp" width="100%" alt="matrix-rain in Pulse mode: dense concentric rings of Katakana." /></a>
@@ -88,33 +103,60 @@
 
 <br/>
 
-<img src="./assets/h-stack.svg" width="100%" alt="Stack" />
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/h-stack-m.svg">
+  <img src="./assets/h-stack.svg" width="100%" alt="Stack" />
+</picture>
 
-<img src="./assets/stack.svg" width="100%" alt="Tech stack: TypeScript, JavaScript, Java and Python; React, Next.js, Angular, Tailwind, React Query and GSAP; Node.js, NestJS, Spring Boot, FastAPI, PostgreSQL, RabbitMQ, Prisma, TypeORM, tRPC and Supabase; AI agents, n8n, WhatsApp API and chatbots; Jest, Vitest, Playwright, JUnit, CI/CD, Docker, Kubernetes, Terraform and AWS; Linux, Neovim, Git, pnpm and Claude Code." />
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/stack-m.svg">
+  <img src="./assets/stack.svg" width="100%" alt="Tech stack: TypeScript, JavaScript, Java and Python; React, Next.js, Angular, Tailwind, React Query and GSAP; Node.js, NestJS, Spring Boot, FastAPI, PostgreSQL, RabbitMQ, Prisma, TypeORM, tRPC and Supabase; AI agents, n8n, WhatsApp API and chatbots; Jest, Vitest, Playwright, JUnit, CI/CD, Docker, Kubernetes, Terraform and AWS; Linux, Neovim, Git, pnpm and Claude Code." />
+</picture>
 
 <br/>
 
-<img src="./assets/h-how.svg" width="100%" alt="How I work" />
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/h-how-m.svg">
+  <img src="./assets/h-how.svg" width="100%" alt="How I work" />
+</picture>
 
-<img src="./assets/how.svg" width="100%" alt="Speak-driven development: I talk, Claude asks, and the spec comes out of the conversation. Grill the plan, write the spec, cut the tickets, test first, review in a clean context." />
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/how-m.svg">
+  <img src="./assets/how.svg" width="100%" alt="Speak-driven development: I talk, Claude asks, and the spec comes out of the conversation. Grill the plan, write the spec, cut the tickets, test first, review in a clean context." />
+</picture>
 
 <p align="center"><sub>See the process in the open: <a href="https://github.com/Serg-Ale/matrix-rain/issues/14">spec #14</a> and its tickets in <a href="https://github.com/Serg-Ale/matrix-rain">matrix-rain</a>.</sub></p>
 
 <br/>
 
-<img src="./assets/h-path.svg" width="100%" alt="Path" />
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/h-path-m.svg">
+  <img src="./assets/h-path.svg" width="100%" alt="Path" />
+</picture>
 
-<img src="./assets/trajectory.svg" width="100%" alt="School with Alura and Java, 2022 intern at TCS, 2023 analyst at TCS, 2024 junior at Aeon Tech, 2026 mid-level at Aeon Tech and partner developer at Kaizen." />
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/trajectory-m.svg">
+  <img src="./assets/trajectory.svg" width="100%" alt="School with Alura and Java, 2022 intern at TCS, 2023 analyst at TCS, 2024 junior at Aeon Tech, 2026 mid-level at Aeon Tech and partner developer at Kaizen." />
+</picture>
 
 <br/>
 
-<img src="./assets/h-community.svg" width="100%" alt="Community and leadership" />
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/h-community-m.svg">
+  <img src="./assets/h-community.svg" width="100%" alt="Community and leadership" />
+</picture>
 
-<img src="./assets/community.svg" width="100%" alt="Community and leadership: president of DACOMP, the computing students' association at UTFPR Cornélio Procópio, 2021 to 2022; president of the campus central students' union (DCE), 2022 to 2023; volunteer full-stack developer at Frente Trans de Londrina since November 2026." />
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/community-m.svg">
+  <img src="./assets/community.svg" width="100%" alt="Community and leadership: president of DACOMP, the computing students' association at UTFPR Cornélio Procópio, 2021 to 2022; president of the campus central students' union (DCE), 2022 to 2023; volunteer full-stack developer at Frente Trans de Londrina since November 2026." />
+</picture>
 
 <br/>
 
-<img src="./assets/h-contact.svg" width="100%" alt="Let's talk" />
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/h-contact-m.svg">
+  <img src="./assets/h-contact.svg" width="100%" alt="Let's talk" />
+</picture>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/serg-alexandre/"><img src="./assets/p-linkedin.svg" height="44" alt="LinkedIn" /></a>
